@@ -21,8 +21,8 @@
     "moment": "^2.31.0"
   },
   "devDependencies": {
-    "@egy186/eslint-config": "^5.2.0",
-    "eslint": "^10.15.0",
+    "@egy186/eslint-config": "^5.4.0",
+    "eslint": "^10.16.0",
     "rimraf": "^6.1.4"
   },
   "engines": {
